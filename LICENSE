@@ -1,0 +1,51 @@
+colorpair Proprietary License
+
+Copyright (c) 2026 Muhammad Zeeshan and Aqsa Kashif. All rights reserved.
+
+1. DEFINITIONS
+"Software" means the colorpair package, including its source code, compiled
+or byte-code files, documentation, and any updates provided by the authors.
+"Authors" means Muhammad Zeeshan and Aqsa Kashif.
+"You" means the individual or entity using the Software.
+
+2. GRANT OF LICENSE
+Subject to the terms of this license, the Authors grant You a non-exclusive,
+non-transferable, revocable, worldwide license to download, install, and use
+the Software, unmodified, for personal, educational, or internal business
+purposes, including using it as a dependency in Your own applications.
+
+3. RESTRICTIONS
+Except as expressly permitted in Section 2, You may not:
+  a. copy, modify, adapt, translate, or create derivative works of the Software;
+  b. redistribute, sublicense, sell, rent, lease, or publish the Software,
+     in whole or in part, in source or binary form;
+  c. reverse engineer, decompile, or disassemble the Software, except to the
+     extent that applicable law expressly prohibits this restriction;
+  d. remove or alter any copyright, license, or attribution notices;
+  e. use the Software to build a competing product or service that
+     substantially reproduces its functionality.
+
+4. OWNERSHIP
+The Software is licensed, not sold. The Authors retain all right, title, and
+interest, including all intellectual property rights, in and to the Software.
+No rights are granted other than those expressly stated in this license.
+
+5. NO WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+6. LIMITATION OF LIABILITY
+IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM,
+OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OF OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+7. TERMINATION
+This license terminates automatically if You breach any of its terms. Upon
+termination, You must stop using the Software and delete all copies in Your
+possession.
+
+8. CONTACT
+For commercial licensing, redistribution rights, or other permissions,
+contact the Authors.

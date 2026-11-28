@@ -1,0 +1,9 @@
+# Ignore everything by default
+*
+
+# Allow only the showcase files
+!.gitignore
+!README.md
+!LICENSE
+!examples/
+!examples/main.py
