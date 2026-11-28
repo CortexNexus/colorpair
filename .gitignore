@@ -7,3 +7,5 @@
 !LICENSE
 !examples/
 !examples/main.py
+!notebooks/
+!notebooks/quickstart.ipynb

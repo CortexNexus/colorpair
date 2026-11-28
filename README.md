@@ -1,4 +1,5 @@
 # colorpair
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CortexNexus/colorpair/blob/main/notebooks/quickstart.ipynb)
 
 Generate deterministic fill/border color pairs from an integer index, and preview them as an HTML page, an SVG image, or colored swatches right in your terminal.
 
@@ -156,6 +157,16 @@ write_config_template("user")     # create a commented settings file ("user" or 
 - `get_color(i)`: return `(fill, border)` for index `i`.
 - `iter_pairs(indices)`: iterate over the pairs for the given indices.
 - `show_pairs(indices, ...)`: preview the pairs (see above).
+
+## Quick test
+
+Install from PyPI:
+
+    pip install colorpair
+
+Try it without installing anything: click the badge above to open the notebook in Google Colab, then choose Runtime, Run all.
+
+Example scripts are in the [examples](examples) folder.
 
 ## License
 
